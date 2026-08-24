@@ -26,11 +26,11 @@ accuracy = model.score(X_test, y_test)
 # -----------------------------
 st.set_page_config(
     page_title="Iris Flower Classifier",
-    page_icon="🌸",
+    page_icon="*",
     layout="centered"
 )
 
-st.title("🌸 Iris Flower Species Classifier")
+st.title("* Iris Flower Species Classifier")
 
 st.write(
     "Enter the flower measurements below and click **Predict** to identify the Iris species."
